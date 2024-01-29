@@ -40,11 +40,12 @@
                 DATABASE - название БД
 
             Например:
-HOST=localhost
-DB_PORT=5432
-DB_USERNAME=postgres
-                DB_PASSWORD=password
-                DATABASE=restaurant
+
+> HOST=localhost
+> DB_PORT=5432
+> DB_USERNAME=postgres
+> DB_PASSWORD=password
+> DATABASE=restaurant
 
            Сохраняем файл и закрываем его.
 
@@ -110,11 +111,11 @@ DB_USERNAME=postgres
 
     Например:
 
-    HOST=localhost
-    DB_PORT=5432
-    DB_USERNAME=postgres
-    DB_PASSWORD=password
-    DATABASE=restaurant
+  >   HOST=localhost
+>     DB_PORT=5432
+>     DB_USERNAME=postgres
+>     DB_PASSWORD=password
+>     DATABASE=restaurant
 
     Сохраняем файл и закрываем его.
     Далее нам нужно установить необходимые библиотеки для проекта.
