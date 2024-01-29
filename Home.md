@@ -40,10 +40,9 @@
                 DATABASE - название БД
 
             Например:
-
-                HOST=localhost
-                DB_PORT=5432
-                DB_USERNAME=postgres
+HOST=localhost
+DB_PORT=5432
+DB_USERNAME=postgres
                 DB_PASSWORD=password
                 DATABASE=restaurant
 
