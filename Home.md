@@ -134,7 +134,7 @@
 
     Далее устанавливаем необходимые библиотеки:
 
-        pip install -r requirements.txt
+        pip install -r .\restaurant\requirements.txt
 
     Перед запуском приложения убедитесь, что каталог REST-API_restaurant имеет следующую структуру:
 
@@ -145,12 +145,11 @@
                 \.env
                 \.gitignore
                 \alembic.ini
-                \config.py
-                \main.py
-                \Readme.txt
-                \requirements.txt
+                \docker-compose.yml
+                \docker-compose-tests.yml
+                \Readme.txt               
 
-    Для запуска приложения можно воспользоваться командой:
+    Для запуска приложения перейдите в каталог **restaurant** и воспользуйтесь командой:
 
         uvicorn main:app --reload
 
