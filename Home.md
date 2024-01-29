@@ -19,33 +19,33 @@
         (можно открыть терминал сразу в папке или перейти в нужный каталог используя команды терминала)
         Далее выполняем команду:
 
-                 git clone https://github.com/asanivv/REST-API_restaurant.git
+         git clone https://github.com/asanivv/REST-API_restaurant.git
 
-        Эта команда загрузит проект в Ваш каталог и в ней появится новый каталог с названием: REST-API_restaurant.
+    Эта команда загрузит проект в Ваш каталог и в ней появится новый каталог с названием:REST-API_restaurant.
 
-         3. Необходимо перейти в каталог REST-API_restaurant и в нем создать файл .env со следующим содержимым:
+    Необходимо перейти в каталог REST-API_restaurant и в нем создать файл .env со следующим содержимым:
 
->                 HOST=
->                 DB_PORT=
->                 DB_USERNAME=
->                 DB_PASSWORD=
->                 DATABASE=
+        HOST=
+        DB_PORT=
+        DB_USERNAME=
+        DB_PASSWORD=
+        DATABASE=
 
-           Необходимо заполнить поля данными указанными ранее при создании новой БД PostgreSQL.
+    Необходимо заполнить поля данными указанными ранее при создании новой БД PostgreSQL.
 
-                HOST - имя сервера
-                DB_PORT - порт по которому доступен сервер
-                DB_USERNAME - пользователь
-                DB_PASSWORD - пароль пользователя
-                DATABASE - название БД
+        HOST - имя сервера
+        DB_PORT - порт по которому доступен сервер
+        DB_USERNAME - пользователь
+        DB_PASSWORD - пароль пользователя
+        DATABASE - название БД
 
-            Например:
+    Например:
 
-> HOST=localhost
-> DB_PORT=5432
-> DB_USERNAME=postgres
-> DB_PASSWORD=password
-> DATABASE=restaurant
+>       HOST=localhost
+>       DB_PORT=5432
+>       DB_USERNAME=postgres
+>       DB_PASSWORD=password
+>       DATABASE=restaurant
 
            Сохраняем файл и закрываем его.
 
@@ -111,11 +111,11 @@
 
     Например:
 
-  >   HOST=localhost
->     DB_PORT=5432
->     DB_USERNAME=postgres
->     DB_PASSWORD=password
->     DATABASE=restaurant
+>       HOST=localhost
+>       DB_PORT=5432
+>       DB_USERNAME=postgres
+>       DB_PASSWORD=password
+>       DATABASE=restaurant
 
     Сохраняем файл и закрываем его.
     Далее нам нужно установить необходимые библиотеки для проекта.
